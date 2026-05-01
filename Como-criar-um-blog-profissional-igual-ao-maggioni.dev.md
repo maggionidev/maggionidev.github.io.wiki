@@ -1,5 +1,3 @@
-# Como Criar um Blog Profissional igual ao maggioni.dev
-
 Este guia completo ensina a configurar, estruturar e hospedar um blog pessoal ou técnico utilizando o **Hugo** (um dos geradores de sites estáticos mais rápidos do mercado), versionado no **GitHub** e hospedado gratuitamente no **GitHub Pages**.
 
 ---
