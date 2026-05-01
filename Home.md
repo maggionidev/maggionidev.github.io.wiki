@@ -30,7 +30,7 @@ O Hugo foi escolhido devido à sua velocidade, estabilidade e formato nativo em 
 
 ## 🏗️ Guias e Documentação
 
-* **[Guia de Criação]** – [Como estruturar um blog com hugo do zero.]()
-* **[Guia de Setup e Uso]** – [Como clonar e rodar este repositório localmente]()
+* **[Guia de Criação]** – [Como estruturar um blog com hugo do zero.](https://github.com/maggionidev/maggionidev.github.io/wiki/Como-criar-um-blog-profissional-igual-ao-maggioni.dev)
+* **[Guia de Setup e Uso]** – [Como clonar e rodar este repositório localmente](https://github.com/maggionidev/maggionidev.github.io/wiki/Como-clonar-e-rodar-este-projeto)
 
 ---
